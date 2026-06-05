@@ -1,13 +1,13 @@
 package BankingManagementSystem
 
 class Login{
-    constructor(){
-
-    }
+//    constructor(){
+//
+//    }
 }
 class Signup{
 
-    constructor(){
+    //constructor(){
 
 //        println("Enter your name: ")
 //        val name = readLine()!!.toString()
